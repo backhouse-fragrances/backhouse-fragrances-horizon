@@ -34,6 +34,11 @@
     assign has_quick_add = false
   endif
 
+  # E-gifts (Backhouse E-Gift app, template product.e-gift) need recipient emails from the app block on the product page.
+  if product.template_suffix == 'e-gift'
+    assign has_quick_add = false
+  endif
+
   assign has_mobile_quick_add = false
   if has_quick_add and settings.mobile_quick_add
     assign has_mobile_quick_add = true

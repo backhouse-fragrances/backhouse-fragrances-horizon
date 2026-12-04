@@ -70,6 +70,10 @@
   if included_items != blank and included_items.size > 0
     assign has_shopper_choices = true
   endif
+  # E-gifts are bought on their product page, where the app block collects recipient emails.
+  if product.template_suffix == 'e-gift'
+    assign has_shopper_choices = true
+  endif
 
 
   # Icon-only style: a small square plus button in the media corner (see quick-add-styles).

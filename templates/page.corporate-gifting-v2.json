@@ -872,7 +872,7 @@
           "settings": {
             "media_type": "image",
             "image": "shopify://shop_images/Self-Service-Gifting-Box-Extra-Ribbons-Square.jpg",
-            "link": "",
+            "link": "shopify://collections/e-gifts",
             "video_loop": true,
             "video_autoplay": false,
             "image_position": "cover",
@@ -1044,10 +1044,9 @@
                 "button": {
                   "type": "button",
                   "name": "t:names.button",
-                  "disabled": true,
                   "settings": {
-                    "label": "Send an E-Gift",
-                    "link": "#gifting-form",
+                    "label": "Shop E-Gifts",
+                    "link": "shopify://collections/e-gifts",
                     "open_in_new_tab": false,
                     "show_arrow": false,
                     "style_class": "button-custom",
