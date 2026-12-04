@@ -172,7 +172,7 @@
           "name": "t:names.heading",
           "static": true,
           "settings": {
-            "text": "",
+            "text": "<p>How it Works</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -206,7 +206,7 @@
           "type": "text",
           "static": true,
           "settings": {
-            "text": "{{ closest.collection.description }}",
+            "text": "<p>Choose a gift box and add your recipient's name and email.<br/>We'll email them that a gift is on the way, and our team takes care of the rest.</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
