@@ -786,7 +786,7 @@
                 "answer": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[TO CONFIRM with Danielle]</p>",
+                    "text": "<p>We send them friendly email reminders on day 3, 30, 60 and 80. They have 90 days from the day their gift email is sent to choose a scent and add their address.</p>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
@@ -833,7 +833,7 @@
                 "answer": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>[TO CONFIRM with Danielle]</p>",
+                    "text": "<p>Yes. Each recipient has 90 days to claim their gift. If it isn't claimed in time, the gift expires and you're refunded automatically: 90% of the gift price, and delivery in full, back to the card you paid with.</p>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
