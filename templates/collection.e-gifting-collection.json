@@ -598,7 +598,7 @@
                 "answer": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>The e-gift email is sent right after checkout. Their candle ships once they choose a scent. [TO CONFIRM: shipping time after they choose]</p>",
+                    "text": "<p>The e-gift email is sent right after checkout. Once they choose a scent, their candle ships from our warehouse in Costa Mesa, California within 1-2 business days (a little longer during the holidays) and usually arrives in 2-4 days in the continental US.</p>",
                     "width": "100%",
                     "max_width": "none",
                     "alignment": "left",
