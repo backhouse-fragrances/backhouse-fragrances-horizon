@@ -330,6 +330,14 @@
               },
               "blocks": {}
             },
+            "custom_liquid_egift_note": {
+              "type": "custom-liquid",
+              "name": "E-gift note (gift sets)",
+              "settings": {
+                "custom_liquid": "{%- comment -%} Only on products in the Gift Boxes collection, not the gift card. Links to the e-gift page. {%- endcomment -%}\n{%- liquid\n  assign collection_handles = product.collections | map: 'handle'\n-%}\n{%- if collection_handles contains 'gift-boxes' and product.handle != 'gift-card' -%}\n<div class=\"rte product-contact-note\"><p>Running out of time? Send an <a href=\"/collections/e-gifts\"><strong>e-gift</strong></a> instead. They get an email right away and pick their scent.</p></div>\n{%- endif -%}"
+              },
+              "blocks": {}
+            },
             "text_aEtTtq": {
               "type": "text",
               "name": "t:names.product_description",
@@ -605,6 +613,7 @@
             "buy_buttons_B8JgcJ",
             "product_addons",
             "custom_liquid_cant_decide",
+            "custom_liquid_egift_note",
             "text_aEtTtq",
             "share_buttons",
             "accordion_product_info"
