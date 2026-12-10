@@ -50,7 +50,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<p>Custom Corporate Gifting, Curated to Leave a Lasting Impression</p>",
+            "text": "<h1>Custom Corporate Gifting, Curated to Leave a Lasting Impression</h1>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -280,7 +280,7 @@
         "heading": {
           "type": "text",
           "settings": {
-            "text": "<p>Three Ways to Gift</p>",
+            "text": "<h2>Three Ways to Gift</h2>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -1395,7 +1395,7 @@
             "heading": {
               "type": "text",
               "settings": {
-                "text": "<p>Join the Brands Who Trust Us</p>",
+                "text": "<h2>Join the Brands Who Trust Us</h2>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -2315,7 +2315,7 @@
                 "heading": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>A branded gift your clients and employees will remember.</p>",
+                    "text": "<h2>A branded gift your clients and employees will remember.</h2>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -2834,7 +2834,7 @@
         "heading": {
           "type": "text",
           "settings": {
-            "text": "<p>Don’t take our word for it.</p>",
+            "text": "<h2>Don’t take our word for it.</h2>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -3627,7 +3627,7 @@
         "heading": {
           "type": "text",
           "settings": {
-            "text": "<p>Frequently Asked Questions</p>",
+            "text": "<h2>Frequently Asked Questions</h2>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -4230,7 +4230,7 @@
         "heading": {
           "type": "text",
           "settings": {
-            "text": "<p>Let’s create something thoughtful</p>",
+            "text": "<h2>Let’s create something thoughtful</h2>",
             "width": "100%",
             "max_width": "none",
             "alignment": "center",
