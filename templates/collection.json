@@ -44,7 +44,7 @@
           "name": "t:names.heading",
           "static": true,
           "settings": {
-            "text": "",
+            "text": "<p>{{ closest.collection.metafields.custom.custom_heading.value }}</p>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
