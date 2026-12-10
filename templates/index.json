@@ -1571,6 +1571,39 @@
           },
           "blocks": {}
         },
+        "text_egift_lnk": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"/collections/e-gifts\">E-Gifts</a></p>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-heading--family)",
+            "font_size": "1.92rem",
+            "enable_mobile_size": true,
+            "mobile_font_size": "1.25rem",
+            "line_height": "tight",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "wrap": "nowrap",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "custom_mobile_padding": false,
+            "mobile-padding-block-start": 0,
+            "mobile-padding-block-end": 0,
+            "mobile-padding-inline-start": 0,
+            "mobile-padding-inline-end": 0,
+            "custom_class": ""
+          },
+          "blocks": {}
+        },
         "text_X2d3eF": {
           "type": "text",
           "settings": {
@@ -1673,6 +1706,7 @@
       },
       "block_order": [
         "text_X1a2bC",
+        "text_egift_lnk",
         "text_X2d3eF",
         "text_X3g4hI",
         "text_X4j5kL"
