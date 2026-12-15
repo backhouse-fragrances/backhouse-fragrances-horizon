@@ -874,3 +874,11 @@ shopify-accelerated-checkout-cart shopify-apple-pay-button,
 shopify-accelerated-checkout-cart shopify-google-pay-button {
   display: none;
 }
+
+/* ==========================================================================
+   Collection "Shop now" buttons scroll to the product grid (#ResultsList).
+   Leave room for the sticky header so it does not cover the first row.
+   ========================================================================== */
+#ResultsList {
+  scroll-margin-top: calc(var(--header-height, 0px) + 16px);
+}
