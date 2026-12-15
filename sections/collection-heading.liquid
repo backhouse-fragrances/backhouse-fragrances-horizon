@@ -2,6 +2,10 @@
   Collection page heading: a full-width video (hidden when none is set), the collection
   title, and the collection description (hidden when blank). Same wrapper and settings as
   the generic Section, with the three blocks fixed in place instead of a free block list.
+
+  "Text over video" stacks the heading and description on top of the video, with their own
+  text colour and overlay. It only applies when the video block renders something, so a
+  collection without a video keeps the normal layout instead of white text on a blank band.
 {% endcomment %}
 
 {% liquid
@@ -9,9 +13,98 @@
   assign heading_title = collection.metafields.custom.custom_heading.value | default: collection.title
 %}
 
-{% capture full_width_children %}
+{% capture video_html %}
   {% content_for 'block', type: '_full-width-video', id: 'video' %}
 {% endcapture %}
+
+{% liquid
+  assign video_html = video_html | strip
+  assign text_over_video = false
+  if section.settings.text_over_video and video_html != blank
+    assign text_over_video = true
+  endif
+%}
+
+{% capture full_width_children %}
+  {{ video_html }}
+  {% if text_over_video and section.settings.over_video_overlay %}
+    <div
+      class="overlay overlay--{{ section.settings.over_video_overlay_style }}"
+      style="
+        --overlay-layer: 1;
+        --overlay-color: {{ section.settings.over_video_overlay_color }};
+        --overlay-color--end: {{ section.settings.over_video_overlay_color | color_modify: 'alpha', 0 }};
+        --overlay-direction: {{ section.settings.over_video_gradient_direction }};
+      "
+    ></div>
+  {% endif %}
+{% endcapture %}
+
+{% if text_over_video %}
+  {% liquid
+    assign over_color = section.settings.over_video_text_color | default: '#ffffff'
+    assign over_rgb = over_color.red | append: ' ' | append: over_color.green | append: ' ' | append: over_color.blue
+    assign scope = '#shopify-section-' | append: section.id
+  %}
+  {% style %}
+    /* Video and content share one grid row; the video stretches to the taller of the two */
+    {{ scope }} .section > .custom-section-full-width,
+    {{ scope }} .section > .custom-section-content {
+      grid-row: 1;
+    }
+
+    {{ scope }} .custom-section-full-width {
+      display: grid;
+    }
+
+    {{ scope }} .section {
+      margin-block-end: {{ section.settings.over_video_gap_below }}px;
+    }
+
+    /* The media is taken out of flow so its intrinsic height cannot stretch the row */
+    {{ scope }} .custom-section-full-width > .full-width-video {
+      position: relative;
+      height: auto;
+      min-height: calc(100vw / (var(--size-style-aspect-ratio)));
+      aspect-ratio: auto;
+      overflow: hidden;
+    }
+
+    {{ scope }} .custom-section-full-width > .full-width-video--custom-height {
+      min-height: var(--full-width-video-height-mobile);
+    }
+
+    {{ scope }} .custom-section-full-width > .full-width-video > :is(video, .deferred-media__poster-button) {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      aspect-ratio: auto;
+      object-fit: cover;
+    }
+
+    {{ scope }} .custom-section-full-width > .full-width-video .deferred-media__poster-button img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    {{ scope }} .custom-section-content,
+    {{ scope }} .custom-section-content .text-block {
+      --color: {{ over_color }};
+      --color-rgb: {{ over_rgb }};
+      --color-foreground: {{ over_color }};
+      --color-foreground-rgb: {{ over_rgb }};
+      color: {{ over_color }};
+    }
+
+    @media screen and (min-width: 750px) {
+      {{ scope }} .custom-section-full-width > .full-width-video--custom-height {
+        min-height: var(--full-width-video-height);
+      }
+    }
+  {% endstyle %}
+{% endif %}
 
 {% capture heading_text %}
   <h1>{{ heading_title }}</h1>
@@ -22,6 +115,12 @@
 
   {% if description_text != blank %}
     {% content_for 'block', type: 'text', id: 'description' %}
+  {% endif %}
+
+  {% if text_over_video and section.settings.over_video_button_label != blank %}
+    <a href="#ResultsList" class="button collection-heading__button">
+      {{- section.settings.over_video_button_label -}}
+    </a>
   {% endif %}
 {% endcapture %}
 
@@ -41,6 +140,92 @@
     "templates": ["collection"]
   },
   "settings": [
+    {
+      "type": "header",
+      "content": "Text over video"
+    },
+    {
+      "type": "checkbox",
+      "id": "text_over_video",
+      "label": "Show heading and text over the video",
+      "info": "Used when the collection has a video. Collections without one keep the normal layout. Banner height comes from the Video block.",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "over_video_text_color",
+      "label": "Text color",
+      "default": "#ffffff",
+      "visible_if": "{{ section.settings.text_over_video }}"
+    },
+    {
+      "type": "text",
+      "id": "over_video_button_label",
+      "label": "Button label",
+      "info": "Scrolls to the products. Leave empty for no button.",
+      "default": "Shop now",
+      "visible_if": "{{ section.settings.text_over_video }}"
+    },
+    {
+      "type": "range",
+      "id": "over_video_gap_below",
+      "label": "Space below the banner",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "default": 32,
+      "visible_if": "{{ section.settings.text_over_video }}"
+    },
+    {
+      "type": "checkbox",
+      "id": "over_video_overlay",
+      "label": "Video overlay",
+      "default": true,
+      "visible_if": "{{ section.settings.text_over_video }}"
+    },
+    {
+      "type": "color",
+      "id": "over_video_overlay_color",
+      "label": "t:settings.overlay_color",
+      "alpha": true,
+      "default": "#0000008c",
+      "visible_if": "{{ section.settings.text_over_video and section.settings.over_video_overlay }}"
+    },
+    {
+      "type": "select",
+      "id": "over_video_overlay_style",
+      "label": "t:settings.overlay_style",
+      "options": [
+        {
+          "value": "solid",
+          "label": "t:options.solid"
+        },
+        {
+          "value": "gradient",
+          "label": "t:options.gradient"
+        }
+      ],
+      "default": "solid",
+      "visible_if": "{{ section.settings.text_over_video and section.settings.over_video_overlay }}"
+    },
+    {
+      "type": "select",
+      "id": "over_video_gradient_direction",
+      "label": "t:settings.gradient_direction",
+      "options": [
+        {
+          "value": "to top",
+          "label": "t:options.up"
+        },
+        {
+          "value": "to bottom",
+          "label": "t:options.down"
+        }
+      ],
+      "default": "to top",
+      "visible_if": "{{ section.settings.text_over_video and section.settings.over_video_overlay and section.settings.over_video_overlay_style == 'gradient' }}"
+    },
     {
       "type": "header",
       "content": "t:content.layout"
