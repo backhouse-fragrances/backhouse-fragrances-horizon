@@ -244,6 +244,14 @@
         ".rte {--max-width--body-normal: 53.5em;}"
       ],
       "settings": {
+        "text_over_video": false,
+        "over_video_text_color": "#ffffff",
+        "over_video_button_label": "Shop now",
+        "over_video_gap_below": 32,
+        "over_video_overlay": true,
+        "over_video_overlay_color": "#0000008c",
+        "over_video_overlay_style": "solid",
+        "over_video_gradient_direction": "to top",
         "content_direction": "column",
         "vertical_on_mobile": true,
         "reverse_on_mobile": false,
@@ -323,7 +331,7 @@
         "text_egHowSteps": {
           "type": "text",
           "settings": {
-            "text": "<ol><li>Choose a gift and add your recipient's name and email.</li><li>They get an email, pick their favorite scent and tell us where to send it.</li><li>We hand-pour their candle and ship it to their door with your note.</li></ol><p>The email goes out right after checkout. Their gift ships once they choose a scent.</p>",
+            "text": "<p><strong>You send it.</strong> Choose a gift, write a personal note and pick when it arrives. Send it today or schedule it for their birthday, the holidays or any day that matters.</p><p><strong>They choose.</strong> They open their gift, choose the scent that feels most like them and tell us where to send it.</p><p><strong>We pour it.</strong> Their candle is hand-poured and shipped to their door with your note tucked inside.</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
