@@ -22,6 +22,7 @@
     },
     "hero_BfDJpc": {
       "type": "hero",
+      "disabled": true,
       "blocks": {
         "text_TjHY9x": {
           "type": "text",
@@ -154,7 +155,6 @@
       "blocks": {
         "video": {
           "type": "_full-width-video",
-          "disabled": true,
           "static": true,
           "settings": {
             "source": "uploaded",
@@ -244,6 +244,7 @@
         ".rte {--max-width--body-normal: 53.5em;}"
       ],
       "settings": {
+        "text_over_video": true,
         "content_direction": "column",
         "vertical_on_mobile": true,
         "reverse_on_mobile": false,
