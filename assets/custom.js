@@ -87,3 +87,17 @@
     }
   }).observe(document.documentElement, { childList: true, subtree: true });
 })();
+
+/* Collection "Shop now" buttons: scroll to the product grid on the same page.
+   The theme does not act on a plain #ResultsList link, so do the scroll here.
+   The stop position below the sticky header comes from scroll-margin-top in custom.css. */
+document.addEventListener('click', (event) => {
+  const link = event.target instanceof Element ? event.target.closest('a[href$="#ResultsList"]') : null;
+  if (!link) return;
+  const url = new URL(link.href, window.location.href);
+  if (url.pathname !== window.location.pathname) return;
+  const target = document.getElementById('ResultsList');
+  if (!target) return;
+  event.preventDefault();
+  target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
