@@ -11,7 +11,6 @@
   "sections": {
     "hero_Q6748Q": {
       "type": "hero",
-      "disabled": true,
       "blocks": {
         "text_A7CiqV": {
           "type": "text",
@@ -107,8 +106,9 @@
       ],
       "name": "t:names.hero",
       "settings": {
-        "media_type_1": "image",
+        "media_type_1": "video",
         "image_1": "shopify://shop_images/DSC_7652_web.jpg",
+        "video_1": "{{ collection.metafields.custom.video.value }}",
         "media_type_2": "image",
         "stack_media_on_mobile": false,
         "custom_mobile_media": false,
@@ -238,6 +238,7 @@
           "blocks": {}
         }
       },
+      "disabled": true,
       "custom_css": [
         ".h1 {--max-width--body-normal: 37.5em; text-wrap: unset;}",
         ".rte {--max-width--body-normal: 53.5em;}"
@@ -1187,7 +1188,6 @@
     },
     "recently_viewed": {
       "type": "recently-viewed-products",
-      "disabled": true,
       "blocks": {
         "static-header": {
           "type": "_product-list-content",
@@ -1431,6 +1431,7 @@
           ]
         }
       },
+      "disabled": true,
       "settings": {
         "layout_type": "grid",
         "carousel_on_mobile": true,
