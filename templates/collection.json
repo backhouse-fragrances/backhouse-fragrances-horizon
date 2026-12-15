@@ -94,7 +94,7 @@
           "name": "t:names.button",
           "settings": {
             "label": "Shop now",
-            "link": "shopify://collections/e-gifts",
+            "link": "/collections/e-gifts#ResultsList",
             "open_in_new_tab": false,
             "show_arrow": false,
             "style_class": "button",
@@ -885,8 +885,8 @@
     }
   },
   "order": [
-    "breadcrumbs",
     "hero_BfDJpc",
+    "breadcrumbs",
     "section",
     "main",
     "section_FjDXYJ",
