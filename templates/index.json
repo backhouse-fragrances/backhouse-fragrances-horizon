@@ -1769,7 +1769,7 @@
               "settings": {
                 "icon_position": "left",
                 "icon": "heart",
-                "custom_svg": "<svg width=\"100%\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke-width=\"1.5\" viewbox=\"0 0 24 24\"> <path clip-rule=\"evenodd\" d=\"m12 21.844-9.588-10a5.672 5.672 0 0 1-1.063-6.551v0a5.673 5.673 0 0 1 9.085-1.474L12 5.384l1.566-1.565a5.673 5.673 0 0 1 9.085 1.474v0a5.673 5.673 0 0 1-1.062 6.548L12 21.844Z\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
+                "custom_svg": "<svg width=\"100%\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke-width=\"1.5\" viewBox=\"0 0 24 24\"> <path clip-rule=\"evenodd\" d=\"m12 21.844-9.588-10a5.672 5.672 0 0 1-1.063-6.551v0a5.673 5.673 0 0 1 9.085-1.474L12 5.384l1.566-1.565a5.673 5.673 0 0 1 9.085 1.474v0a5.673 5.673 0 0 1-1.062 6.548L12 21.844Z\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
                 "icon_width": 24,
                 "use_height": false,
                 "height": 24,
@@ -1876,7 +1876,7 @@
               "settings": {
                 "icon_position": "left",
                 "icon": "star",
-                "custom_svg": "<svg width=\"100%\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke-width=\"1.5\" viewbox=\"0 0 24 24\"> <path clip-rule=\"evenodd\" d=\"m12.695 1.676 3.198 6.334 6.154.61a.77.77 0 0 1 .477 1.313l-5.064 5.02 1.878 6.82a.777.777 0 0 1-1.1.894l-6.24-3.09-6.23 3.086a.777.777 0 0 1-1.1-.893l1.878-6.821-5.068-5.02a.77.77 0 0 1 .478-1.313l6.154-.61 3.192-6.33a.783.783 0 0 1 1.393 0Z\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
+                "custom_svg": "<svg width=\"100%\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke-width=\"1.5\" viewBox=\"0 0 24 24\"> <path clip-rule=\"evenodd\" d=\"m12.695 1.676 3.198 6.334 6.154.61a.77.77 0 0 1 .477 1.313l-5.064 5.02 1.878 6.82a.777.777 0 0 1-1.1.894l-6.24-3.09-6.23 3.086a.777.777 0 0 1-1.1-.893l1.878-6.821-5.068-5.02a.77.77 0 0 1 .478-1.313l6.154-.61 3.192-6.33a.783.783 0 0 1 1.393 0Z\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
                 "icon_width": 24,
                 "use_height": false,
                 "height": 24,
@@ -1983,7 +1983,7 @@
               "settings": {
                 "icon_position": "left",
                 "icon": "chat_bubble",
-                "custom_svg": "<svg width=\"100%\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke-width=\"1.5\" viewbox=\"0 0 24 24\"> <path clip-rule=\"evenodd\" d=\"M12 23.25c6.213 0 11.25-5.037 11.25-11.25S18.213.75 12 .75.75 5.787.75 12 5.787 23.25 12 23.25Z\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> <path d=\"M8.25 8.625a.375.375 0 1 1 0 .75.375.375 0 0 1 0-.75m7.5 0a.375.375 0 1 1 0 .75.375.375 0 0 1 0-.75M18.048 15a6.752 6.752 0 0 1-12.1 0\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
+                "custom_svg": "<svg width=\"100%\" aria-hidden=\"true\" focusable=\"false\" fill=\"none\" stroke-width=\"1.5\" viewBox=\"0 0 24 24\"> <path clip-rule=\"evenodd\" d=\"M12 23.25c6.213 0 11.25-5.037 11.25-11.25S18.213.75 12 .75.75 5.787.75 12 5.787 23.25 12 23.25Z\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> <path d=\"M8.25 8.625a.375.375 0 1 1 0 .75.375.375 0 0 1 0-.75m7.5 0a.375.375 0 1 1 0 .75.375.375 0 0 1 0-.75M18.048 15a6.752 6.752 0 0 1-12.1 0\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path> </svg>",
                 "icon_width": 24,
                 "use_height": false,
                 "height": 24,
@@ -2228,6 +2228,7 @@
         "text_i4HdF9",
         "button_ifVMDt"
       ],
+      "disabled": true,
       "custom_css": [
         ".hero {min-height: 576px !important;}",
         "@media screen and (max-width: 749px) {.hero {min-height: 400px !important; }}"
